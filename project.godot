@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="game-survival-arena-2D.v1.0"
-run/main_scene="uid://c8n4v5x8y2q1r"
+run/main_scene="uid://c0mo843q8qfmf"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
 
