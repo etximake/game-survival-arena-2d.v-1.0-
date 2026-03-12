@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dqy5h3j7lamnp"]
+
+[ext_resource type="Script" uid="uid://crz4n8m6p2lqw" path="res://traps/trap_base.gd" id="1_trap"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kill_zone"]
+size = Vector2(40, 40)
+
+[node name="Trap" type="StaticBody2D"]
+script = ExtResource("1_trap")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+
+[node name="KillZone" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone"]
+shape = SubResource("RectangleShape2D_kill_zone")

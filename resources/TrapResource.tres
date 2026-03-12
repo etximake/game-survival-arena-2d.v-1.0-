@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="TrapResource" load_steps=2 format=3 uid="uid://cmlm2pfjn4aeq"]
+
+[ext_resource type="Script" uid="uid://bq40wn8wumt5h" path="res://resources/trap_resource.gd" id="1_a5qxy"]
+
+[resource]
+script = ExtResource("1_a5qxy")
+shape_points = [null]
+metadata/_custom_type_script = "uid://bq40wn8wumt5h"

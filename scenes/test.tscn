@@ -1,3 +1,8 @@
-[gd_scene format=3 uid="uid://c0mo843q8qfmf"]
+[gd_scene load_steps=2 format=3 uid="uid://c0mo843q8qfmf"]
+
+[ext_resource type="PackedScene" uid="uid://c7upguhr2kmmn" path="res://scenes/ball.tscn" id="1_errlg"]
 
 [node name="Node2D" type="Node2D"]
+
+[node name="Ball" parent="." instance=ExtResource("1_errlg")]
+position = Vector2(498, 693)

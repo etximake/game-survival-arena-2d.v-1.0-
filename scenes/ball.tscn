@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://cc4bhkx8irtv1"]
+
+[ext_resource type="Script" uid="uid://bgnaa46qj1kce" path="res://objects/ball.gd" id="1_ball"]
+[ext_resource type="Texture2D" uid="uid://c4476u53od0y" path="res://assets/flag_us/flagbase.png" id="2_f7cbr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_collision"]
+radius = 65.12296
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_area"]
+radius = 64.381676
+
+[node name="Ball" type="RigidBody2D"]
+contact_monitor = true
+max_contacts_reported = 4
+script = ExtResource("1_ball")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_f7cbr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_collision")
+
+[node name="BallArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BallArea"]
+shape = SubResource("CircleShape2D_area")

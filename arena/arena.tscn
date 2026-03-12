@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://bxk3cj2m5q8nr"]
+
+[ext_resource type="Script" uid="uid://j2p4imfg6ifa" path="res://arena/arena.gd" id="1_arena"]
+[ext_resource type="PackedScene" uid="uid://cc4bhkx8irtv1" path="res://scenes/ball.tscn" id="2_u13ga"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_boundary"]
+radius = 440.0
+
+[node name="Arena" type="Node2D"]
+script = ExtResource("1_arena")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(540, 960)
+
+[node name="Boundary" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundary"]
+position = Vector2(540, 960)
+shape = SubResource("CircleShape2D_boundary")
+
+[node name="Polygon2D" type="Polygon2D" parent="Boundary"]
+color = Color(0, 1, 1, 1)
+
+[node name="BallContainer" type="Node2D" parent="."]
+
+[node name="TrapContainer" type="Node2D" parent="."]
+
+[node name="Background" type="ColorRect" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1080.0
+offset_bottom = 1920.0
+color = Color(0.0588235, 0.0588235, 0.0588235, 1)
+
+[node name="Ball" parent="." instance=ExtResource("2_u13ga")]
+position = Vector2(360, 1000)

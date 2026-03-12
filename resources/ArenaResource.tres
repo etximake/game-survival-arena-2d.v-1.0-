@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ArenaResource" load_steps=4 format=3 uid="uid://c8evybmd2uvax"]
+
+[ext_resource type="Texture2D" uid="uid://bi1eyfmgk3ahw" path="res://assets/flag_us/Alabama_round.png" id="1_7pb7q"]
+[ext_resource type="Script" uid="uid://badacx1u8fda3" path="res://resources/arena_resource.gd" id="1_sflwa"]
+[ext_resource type="Script" uid="uid://bq40wn8wumt5h" path="res://resources/trap_resource.gd" id="2_7pb7q"]
+
+[resource]
+script = ExtResource("1_sflwa")
+ball_colors = Array[Color]([Color(0.9154215, 0, 0.113840096, 1)])
+ball_logos = Array[Texture2D]([ExtResource("1_7pb7q")])
+metadata/_custom_type_script = "uid://badacx1u8fda3"
